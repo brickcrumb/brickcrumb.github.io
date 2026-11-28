@@ -312,7 +312,7 @@ fetch('data.json')
     allEvents = data;
     fillSubjectFilter();
     fillOlympiadFilter();
-    render(allEvents);
+    applyFilters();
   })
   .catch(err => {
     document.getElementById('next-event').textContent = 'Ошибка загрузки data.json: ' + err;
