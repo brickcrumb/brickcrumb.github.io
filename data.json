@@ -123,11 +123,24 @@
     "type": "registration",
     "date_start": null,
     "date_end": null,
-    "classes": "5–11",
+    "classes": "8–11",
     "format": null,
     "url": "https://mmo.mccme.ru/",
     "prep_url": null,
-    "notes": "Даты уточняются"
+    "notes": "Предварительные даты проведения опубликованы, регистрация уточняется"
+  },
+  {
+    "olympiad": "Математический праздник",
+    "subject": "math",
+    "event": "Приглашение участников",
+    "type": "registration",
+    "date_start": "2026-12-01",
+    "date_end": "2026-12-07",
+    "classes": "6–7",
+    "format": "онлайн",
+    "url": "https://olympiads.mccme.ru/matprazdnik/",
+    "prep_url": null,
+    "notes": "Приглашение на Математический праздник"
   },
   {
     "olympiad": "Математический праздник",
@@ -405,15 +418,15 @@
   {
     "olympiad": "МОШ (физика)",
     "subject": "physics",
-    "event": "Регистрация",
-    "type": "registration",
+    "event": "Отборочный этап",
+    "type": "tour",
     "date_start": null,
     "date_end": null,
     "classes": "7–11",
     "format": null,
     "url": "https://mosh.olimpiada.ru/",
     "prep_url": null,
-    "notes": "Даты уточняются"
+    "notes": "Объявлены граничные баллы по результатам отборочного этапа (этап завершён)"
   },
   {
     "olympiad": "Олимпиада «Курчатов»",
@@ -520,22 +533,61 @@
     "notes": "Даты уточняются"
   },
   {
-    "olympiad": "МОШ (информатика)",
+    "olympiad": "МОШ (информатика, 6–9 кл.)",
     "subject": "informatics",
-    "event": "Регистрация",
-    "type": "registration",
-    "date_start": null,
+    "event": "Отборочный этап (тур 1)",
+    "type": "tour",
+    "date_start": "2026-12-19",
     "date_end": null,
-    "classes": "5–11",
-    "format": null,
+    "classes": "6–9",
+    "format": "очно",
     "url": "https://mos-inf.olimpiada.ru/",
     "prep_url": null,
-    "notes": "Даты уточняются"
+    "notes": "Очный тур"
+  },
+  {
+    "olympiad": "МОШ (информатика, 6–9 кл.)",
+    "subject": "informatics",
+    "event": "Отборочный этап (тур 2)",
+    "type": "tour",
+    "date_start": "2027-01-16",
+    "date_end": null,
+    "classes": "6–9",
+    "format": "очно",
+    "url": "https://mos-inf.olimpiada.ru/",
+    "prep_url": null,
+    "notes": "Очный тур"
+  },
+  {
+    "olympiad": "МОШ (информатика, 10–11 кл.)",
+    "subject": "informatics",
+    "event": "Отборочный этап (тур 1)",
+    "type": "tour",
+    "date_start": "2027-02-14",
+    "date_end": null,
+    "classes": "10–11",
+    "format": "очно",
+    "url": "https://mos-inf.olimpiada.ru/",
+    "prep_url": null,
+    "notes": "Очный тур"
+  },
+  {
+    "olympiad": "МОШ (информатика, 10–11 кл.)",
+    "subject": "informatics",
+    "event": "Отборочный этап (тур 2)",
+    "type": "tour",
+    "date_start": "2027-02-28",
+    "date_end": null,
+    "classes": "10–11",
+    "format": "очно",
+    "url": "https://mos-inf.olimpiada.ru/",
+    "prep_url": null,
+    "notes": "Очный тур"
   },
   {
     "olympiad": "МОШ (робототехника)",
     "subject": "informatics",
-    "event": "Отборочный этап (5–8 кл.)",
+    "event": "Практический тур (РОБОСТЕП, 5–8 кл.)",
     "type": "tour",
     "date_start": "2026-11-16",
     "date_end": "2026-11-29",
@@ -543,20 +595,20 @@
     "format": "онлайн",
     "url": "https://mos-robotics.olimpiada.ru/",
     "prep_url": null,
-    "notes": "Практический тур"
+    "notes": "Регистрация доступна до конца тура"
   },
   {
-    "olympiad": "МОШ (робототехника)",
+    "olympiad": "МОШ (информационная безопасность)",
     "subject": "informatics",
-    "event": "Отборочный этап (5–8 кл.)",
+    "event": "Отборочный этап",
     "type": "tour",
-    "date_start": "2026-12-04",
-    "date_end": "2026-12-14",
-    "classes": "5–8",
+    "date_start": "2026-12-11",
+    "date_end": "2026-12-20",
+    "classes": "7–8",
     "format": "онлайн",
-    "url": "https://mos-robotics.olimpiada.ru/",
+    "url": "https://mosh.olimpiada.ru/",
     "prep_url": null,
-    "notes": "Теоретический тур"
+    "notes": null
   },
   {
     "olympiad": "Высшая проба (информатика)",
@@ -819,17 +871,43 @@
     "notes": "Даты уточняются"
   },
   {
-    "olympiad": "МОШ (Биология/Генетика)",
+    "olympiad": "МОШ (биология, 9–11 кл.)",
     "subject": "biology",
-    "event": "Регистрация",
-    "type": "registration",
+    "event": "Отборочный этап",
+    "type": "tour",
+    "date_start": "2026-11-27",
+    "date_end": "2026-11-29",
+    "classes": "9–11",
+    "format": "онлайн",
+    "url": "https://mosh.olimpiada.ru/",
+    "prep_url": null,
+    "notes": "Регистрация доступна до конца этапа"
+  },
+  {
+    "olympiad": "МОШ (биология, 5–8 кл.)",
+    "subject": "biology",
+    "event": "Отборочный этап",
+    "type": "tour",
     "date_start": null,
     "date_end": null,
-    "classes": "5–11",
+    "classes": "5–8",
     "format": null,
     "url": "https://mosh.olimpiada.ru/",
     "prep_url": null,
     "notes": "Даты уточняются"
+  },
+  {
+    "olympiad": "МОШ (генетика)",
+    "subject": "biology",
+    "event": "Отборочный этап",
+    "type": "tour",
+    "date_start": null,
+    "date_end": null,
+    "classes": "9–11",
+    "format": null,
+    "url": "https://mosh.olimpiada.ru/",
+    "prep_url": null,
+    "notes": "Идёт проверка работ участников"
   },
   {
     "olympiad": "Олимпиада «Ломоносов» (биология)",
@@ -975,6 +1053,19 @@
     "notes": "Даты уточняются"
   },
   {
+    "olympiad": "МОШ (химия)",
+    "subject": "chemistry",
+    "event": "Отборочный этап",
+    "type": "tour",
+    "date_start": "2026-11-26",
+    "date_end": "2026-12-16",
+    "classes": "8–11",
+    "format": "онлайн",
+    "url": "https://mosh.olimpiada.ru/",
+    "prep_url": null,
+    "notes": "Регистрация доступна до конца этапа"
+  },
+  {
     "olympiad": "Высшая проба (химия)",
     "subject": "chemistry",
     "event": "Регистрация",
@@ -1040,19 +1131,6 @@
     "notes": "Даты уточняются"
   },
   {
-    "olympiad": "МОШ (химия)",
-    "subject": "chemistry",
-    "event": "Регистрация",
-    "type": "registration",
-    "date_start": null,
-    "date_end": null,
-    "classes": "5–11",
-    "format": null,
-    "url": "https://mosh.olimpiada.ru/",
-    "prep_url": null,
-    "notes": "Даты уточняются"
-  },
-  {
     "olympiad": "Юные таланты (Химия)",
     "subject": "chemistry",
     "event": "Регистрация",
@@ -1076,7 +1154,7 @@
     "format": "онлайн",
     "url": "https://mosh.olimpiada.ru/",
     "prep_url": null,
-    "notes": null
+    "notes": "Регистрация доступна до конца этапа"
   },
   {
     "olympiad": "МОШ (экология)",
