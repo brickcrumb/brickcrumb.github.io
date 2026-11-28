@@ -743,15 +743,41 @@
   {
     "olympiad": "МОШ (астрономия)",
     "subject": "astronomy",
-    "event": "Регистрация",
+    "event": "Регистрация на отборочный этап",
     "type": "registration",
+    "date_start": "2026-11-06",
+    "date_end": "2026-12-17",
+    "classes": "5–11",
+    "format": "онлайн",
+    "url": "https://mosastro.olimpiada.ru/news/270",
+    "prep_url": null,
+    "notes": "До 17 декабря 23:59 МСК"
+  },
+  {
+    "olympiad": "МОШ (астрономия)",
+    "subject": "astronomy",
+    "event": "Отборочный этап",
+    "type": "tour",
+    "date_start": "2026-12-04",
+    "date_end": "2026-12-17",
+    "classes": "5–11",
+    "format": "онлайн",
+    "url": "https://mosastro.olimpiada.ru/news/270",
+    "prep_url": null,
+    "notes": "С 10:00 4 декабря до 23:59 17 декабря МСК. Дистанционный формат"
+  },
+  {
+    "olympiad": "МОШ (астрономия)",
+    "subject": "astronomy",
+    "event": "Заключительный этап",
+    "type": "tour",
     "date_start": null,
     "date_end": null,
     "classes": "5–11",
-    "format": null,
+    "format": "очно",
     "url": "https://mosastro.olimpiada.ru/",
     "prep_url": null,
-    "notes": "Даты уточняются"
+    "notes": "Очный, январь. На сайте указан «январь 2026» — вероятно, опечатка (2027). Точные даты туров уточняются"
   },
   {
     "olympiad": "Олимпиада «Ломоносов» (астрономия)",
